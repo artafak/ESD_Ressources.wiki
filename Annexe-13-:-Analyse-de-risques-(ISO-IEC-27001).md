@@ -1,6 +1,6 @@
 ## Ressources intéressantes
  
-=> Accès aux ressources [dans le repo Github](https://github.com/artafak/ESD_Ressources/tree/main/Annexe13) ou [sur Google Drive] (https://drive.google.com/drive/folders/1dTdLv7EPdGfhrewqp5TCMr59cIotPyI3?usp=sharing)
+**=> Accès aux ressources** [dans le repo Github](https://github.com/artafak/ESD_Ressources/tree/main/Annexe13) ou [sur Google Drive](https://drive.google.com/drive/folders/1dTdLv7EPdGfhrewqp5TCMr59cIotPyI3?usp=sharing)
 
 **AD-27-05_-_NSAI_ISO_27001.2022_Readiness_Questionnaire_-_Rev_1_.01 (pdf)**  
 > Questionnaire ISO27001:2022 - Pas particulièrement utile pour l'annexe, mais indispensable dans le cas d'un entretien préalable au début d'un audit.   
