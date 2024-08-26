@@ -1,5 +1,5 @@
 ## Documents de référence 
-**=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/upload/main/M%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
+**=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/tree/main/M%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
 
 **iso-iec-27005-2022** (_2022 - 4ème Edition_)  **EN/FR**   
 > _Sécurité de l'information, cybersécurité et protection de la vie privée — Conseils sur la gestion des risques liés à la sécurité de l'information_  
