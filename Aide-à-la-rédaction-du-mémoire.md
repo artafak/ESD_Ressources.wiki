@@ -22,3 +22,26 @@
 - [Eléments publics de doctrine militaire de lutte informatique offensive](https://www.defense.gouv.fr/sites/default/files/ema/El%C3%A9ments%20publics%20de%20doctrine%20militaire%20de%20lutte%20informatique%20OFFENSIVE.pdf)
 - [Lutte contre le financement du terrorisme (Dossier de presse 2015)](https://www.economie.gouv.fr/files/dpfinalluttecontrefinancementterrorisme_18mars2015.pdf)
 - 
+
+***
+
+# Astuces utiles  
+## Researchgate.net  
+Le site [ResearchGate](https://www.researchgate.net/) est une véritable source d'information centralisant de nombreux travaux de chercheurs dans tous les sujets (dont la cyber). La majorité des travaux provient de chercheurs du monde entier, publiant leurs recherches au sein de la communauté scientifique.  
+Une partie de ces travaux est disponible sans inscription, mais seulement de manière limitée (_généralement les premières pages d'une étude_).
+Pour s'inscrire, il est nécessaire de suivre un processus de validation assez contraignant, nécessitant une adresse mail appartenant à une organisation enregistrée dans un domaine de recherche. Dans notre cas, le fait d'appartenir à un site de formation et d'être étudiant est un moyen efficace.  
+Grâce à votre adresse mail @esdacademy.eu, vous pouvez vous inscrire sur ce site, et vous devrez suivre le processus de vérification en envoyant votre attestation de formation fournie par l'ENI.  
+Le site marche également par cooptation. Les personnes déjà inscrites appartenant à la même organisation (esdacademy) peuvent valider/reconnaître votre inscription (validation par ses pairs), et accélérer le processus de vérification.    
+
+**Ce site est une mine d'information pour trouver et agrémenter votre sujet de R&D, mais également pour vos futures recherches dans votre métier !**  
+
+Lors de votre inscription, choisissez :    
+* Degree : Master of technology  
+* Institution :  ESDAcademy  
+* Department : Digital Technology  
+
+> PS : L'institution ESDAcademy n'existait pas, j'ai demandé sa création lors de mon inscription en fournissant toutes les informations nécessaires au travers de l'ENI.  Renseignez bien ces informations lors de votre inscription afin d'éviter un échec de validation.  
+
+Parmi les personnes que vous pouvez indiquer comme faisant partie de votre organisation, vous pouvez renseigner mon adresse : g.morin-fauconnier@esdacademy.eu
+
+***
