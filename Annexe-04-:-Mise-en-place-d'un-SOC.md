@@ -1,3 +1,7 @@
+## Partage Google Drive  
+Vous pouvez retrouver certaines ressources, et des VM déjà configurées pour servir d'exemple, sur le dossier [Google Drive Partagé](https://drive.google.com/drive/folders/1edqdRlgekDzLBwkcqbEyXEYt6LAB6O07?usp=sharing)  
+
+
 ## Liens vers des références utiles
 
 https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci  
