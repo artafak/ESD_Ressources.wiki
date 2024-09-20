@@ -35,7 +35,7 @@ Pour la temporalité, il est préférable d'utiliser un schéma clair, avec des 
 
 Pour déterminer les actions du projet et en déduire des étapes claires, [un PDCA (Plan-Do-Check-Act)](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/) sera essentiel et surtout enrichissant pour bien comprendre le raisonnement autour de votre projet. 
 
-Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utilisez une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.
+Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utiliser une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.
 
 
 ## Réaliser l'analyse de risques
