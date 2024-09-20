@@ -1,23 +1,25 @@
 
-# Analyse de risques
 
-## Documents de référence 
+# Documents de référence 
 **=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/tree/main/M%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
-
-**[iso-iec-27005-2022](https://github.com/artafak/ESD_Ressources/blob/main/M%C3%A9moire/iso-iec-27005-2022-fr_translated.pdf)** (_2022 - 4ème Edition_)  **EN/FR**   
-> _Sécurité de l'information, cybersécurité et protection de la vie privée — Conseils sur la gestion des risques liés à la sécurité de l'information_  
-> Document de référence de la norme internationale standard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS RM (ou autre méthode similaire)  
-
-
-**[Certification EUCS](https://next.ink/149114/cybersecurite-europeenne-en-france-les-critiques-continuent-de-pleuvoir-sur-eucs)** 
-> La cybersécurité européenne passera par la très attendue directive EUCS. Elle aura pour mission de planter un cadre commun et les bases pour un marché numérique unique sécurisé. Problème, ce schéma est décrié par plusieurs pays, dont la France. La CNIL avait pointé plusieurs problèmes en juillet. La Commission Supérieure du Numérique et des Postes et le Cigref lui emboitent le pas. 
-
-
-**[Directive NIS2](https://www.cyber-securite.fr/la-directive-nis2-un-pas-vers-une-cybersecurite-renforcee )** 
-> La directive NIS2 représente une évolution majeure dans la régulation de la cybersécurité au sein de l’Union européenne. Adoptée en janvier 2023, elle vise à renforcer la résilience des infrastructures critiques face aux menaces cybernétiques toujours plus sophistiquées.	
 
 
 *** 
+
+# Démarrage de votre mémoire
+
+
+Certaines pages sont nécessaires à insérer dans votre mémoire : 
+- votre présentation personnelle - _1 ou 2 pages en fonction de votre expérience_ 
+- votre CV professionnel indiquant vos compétences et vos activités passées (les plus marquantes) - _1 ou 2 pages_ 
+- votre fiche de poste détaillant vos missions et vos objectifs au sein de votre structure  - _1 ou 2 pages_
+- une page de remerciement envers votre hiérarchie, votre tuteur, votre famille, votre entourage professionnel (bref, qui vous voulez...) - _1 page_  
+- présentation de votre entreprise (nom, taille, type de structure, implantation géographique, secteur d'activité, contraintes particulières...) - _1 à 3 pages en fonction de la taille de votre structure_
+- présentation de votre bureau, de votre équipe ou de votre secteur et des missions qui leurs sont dévolues. - _1 à 2 pages_ 
+
+
+
+
 
 
 ## Présentation de votre projet
@@ -25,15 +27,15 @@
 
 Avant toute chose, vous devez présenter votre projet. Il sera nécessaire de l'aborder dans un **contexte** (_pourquoi ce projet ?_), **une temporalité** (_Combien de temps à pris le projet dans la globalité ? Combien de temps à duré chaque étape ?_), et en faire **l'expression de besoin** (_A quoi il sert et quelle est sa plus-value ?_) sans oublier de citer les **rôles de chaque acteur** du projet (_responsable du projet, responsable hiérarchique, responsable technique ..._)
 
-Pour le contexte, expliquez en détail l'intérêt du projet 
-_Quelle est la situation actuelle ? (ses problématiques, ses forces, ses faiblesses ...). Pourquoi ce projet ? Quels ont été les enjeux pour l'entreprise ? Pourquoi ce projet a été choisi plutôt qu'un autre ? Le besoin était t-il crucial ou d'intérêt pour l'entreprise ? Est-il rattaché à un autre projet de plus grande (ou moindre) envergure ?_
+Pour le contexte, expliquez en détail l'intérêt du projet (_Quelle est la situation actuelle ? ses problématiques, ses forces, ses faiblesses ... ? Pourquoi ce projet ? Quels ont été les enjeux pour l'entreprise ? Pourquoi ce projet a été choisi plutôt qu'un autre ? Le besoin était t-il crucial ou d'intérêt pour l'entreprise ? Est-il rattaché à un autre projet de plus grande (ou moindre) envergure ?_)
 Il est essentiel que dans cette étape, le lecteur de votre dossier puisse comprendre facilement l'intérêt du projet dans l'écosystème de votre entreprise, et les enjeux qu'il suscite.
+Les objectifs du projet doivent être clairs et détaillés. Ces objectifs doivent être [SMART : Spécifiques, Mesurables, Atteignables, Pertinents et Temporellement définis](https://www.e-strategic.fr/blog/objectifs-smart-strategie-marketing-digital/), pour donner un schéma directeur au projet. 
 
-Pour la temporalité, il est préférable d'utiliser un schéma clair, avec des étapes bien définies dans une durée fixe. Un diagramme de Gantt fera l'affaire, et est assez simple à réaliser. Un outil gratuit et opensource comme [GanttProject](https://www.ganttproject.biz/download/gp30) vous facilitera la tâche, sinon vous pouvez opter pour des sites en ligne qui vous donneront le même résultat. 
+Pour la temporalité, il est préférable d'utiliser un schéma clair, avec des étapes bien définies dans une durée fixe. Un diagramme de Gantt fera l'affaire, et est assez simple à réaliser. Un outil gratuit et opensource comme [GanttProject](https://www.ganttproject.biz/download/gp30) vous facilitera la tâche, sinon vous pouvez opter pour des sites en ligne qui vous donneront le même résultat. N'hésitez pas à faire apparaître les étapes clés du projet, elles vous seront utiles au moment de votre soutenance devant le jury. 
 
 Pour déterminer les actions du projet et en déduire des étapes claires, [un PDCA (Plan-Do-Check-Act)](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/) sera essentiel et surtout enrichissant pour bien comprendre le raisonnement autour de votre projet. 
 
-Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utilisez une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'oeil qui est responsable de quoi dans votre projet.
+Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utilisez une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.
 
 
 ## Réaliser l'analyse de risques
@@ -45,13 +47,36 @@ Utilisez la méthode EBIOS Risk Manager vue en cours. Vous pouvez retrouver les 
 
 En complément, vous pouvez suivre [les cours en ligne EBIOS RM - la méthode dans la pratique](https://amnbrains.com/series/ebios-rm-dans-la-pratique) qui offrent un complément détaillé sur chaque élément à travers les ateliers à réaliser.
 
+Pour la création de votre socle de sécurité, il est nécessaire de vous baser sur des référentiels. En fonction du type d'entreprise où vous êtes, vous avez le choix entre :  
+- Le [**guide d'hygiène informatique** de l'ANSSI](https://cyber.gouv.fr/publications/guide-dhygiene-informatique) avec les 42 mesures pour renforcer la sécurité d'un SI
+- Le [**Règlement Général sur la Protection des Données**](https://www.cnil.fr/fr/reglement-europeen-protection-donnees) pour tous les traitements de données personnelles et la protection de la vie privée, et les mesures utiles à l'[AIPD](https://www.cnil.fr/fr/RGPD-analyse-impact-protection-des-donnees-aipd) 
+- La [directive **Sécurité des réseaux et de l’information** (dite « directive NIS »)](https://cyber.gouv.fr/la-directive-nis) qui a pour objectif d' assurer un niveau de sécurité élevé et commun pour les réseaux et les systèmes d’information de l’Union européenne
+> Cette réglementation s’adresse à tout opérateur désigné Opérateur de service essentiel par arrêté du Premier Ministre
+- La [directive **Sécurité des réseaux et de l’information 2** (dite « directive NIS2 »)](https://cyber.gouv.fr/la-directive-nis-2) qui est l'évolution de la directive d'origine NIS, ajoutant une extension de périmètre à d'autres entreprises et amène aussi les Etats membres à renforcer leur coopération en matière de gestion de crise cyber, en donnant notamment un cadre formel au réseau CyCLONe (Cyber Crisis Liaison Organisation Network) qui rassemble l’ANSSI et ses homologues européens.
+- La [norme **ISO 27001** sur la sécurité de l'information, la cybersécurité et la protection de la vie privée](https://github.com/artafak/ESD_Ressources/tree/main/Annexe13) qui permet de comparer le niveau de maturité du SI avec les exigences de la norme. 
+- La [norme **ISO/IEC 27005**](https://github.com/artafak/ESD_Ressources/blob/main/M%C3%A9moire/iso-iec-27005-2022-fr_translated.pdf) (_2022 - 4ème Edition_)  **EN/FR**   
+_Sécurité de l'information, cybersécurité et protection de la vie privée — Conseils sur la gestion des risques liés à la sécurité de l'information_  
+Document de référence de la norme internationale standard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS RM (ou autre méthode similaire)  
+- la [Certification **EUCS**](https://next.ink/149114/cybersecurite-europeenne-en-france-les-critiques-continuent-de-pleuvoir-sur-eucs) qui a pour mission de planter un cadre commun et les bases pour un marché numérique unique sécurisé au niveau européen. 
+
+Dans le cas où votre entreprise est un OIV (_Opérateur d'Importance Vitale_) ou relié à un organisme publique traitant des données sensibles, vous pourriez avoir besoin de [la **liste des 70 recommandations** pour les architectures des SI sensibles ou DR](https://cyber.gouv.fr/publications/recommandations-pour-les-architectures-des-si-sensibles-ou-dr) 
 
 
 
 
+***
+
+## Conseils
+
+Suivez bien les conseils donnés par l'ESD. Restez factuel, gardez à l'esprit que vous êtes le chef du projet que vous présentez (_**j'ai** réalisé, **j'ai** demandé, **j'ai** effectué telle ou telle action ..._) 
+Partez du principe que le lecteur de votre mémoire n'est pas dans votre tête : vous devez vulgariser les éléments techniques et simplifier les détails, quitte à rajouter en annexe les éléments trop complexes que vous souhaitez tout de même partager. 
+N'hésitez pas à mettre des schémas simples, mais toujours plus efficaces que de longs paragraphes. 
+Ne vous arrêtez pas sur des détails, restez simples, et essayez de dérouler votre scénario (votre projet) de manière fluide. 
+Mettez en lumière les étapes clés de votre projet. Ce sont ces points précis et particulièrement importants qui seront intéressants à présenter à l'oral devant le jury. 
 
 
 
+***
 
 
 
