@@ -1,9 +1,24 @@
+
+# Analyse de risques
+
 ## Documents de référence 
 **=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/tree/main/M%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
 
 **[iso-iec-27005-2022](https://github.com/artafak/ESD_Ressources/blob/main/M%C3%A9moire/iso-iec-27005-2022-fr_translated.pdf)** (_2022 - 4ème Edition_)  **EN/FR**   
 > _Sécurité de l'information, cybersécurité et protection de la vie privée — Conseils sur la gestion des risques liés à la sécurité de l'information_  
 > Document de référence de la norme internationale strandard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS (ou autre méthode)  
+
+
+**[Certification EUCS](https://next.ink/149114/cybersecurite-europeenne-en-france-les-critiques-continuent-de-pleuvoir-sur-eucs)** 
+> La cybersécurité européenne passera par la très attendue directive EUCS. Elle aura pour mission de planter un cadre commun et les bases pour un marché numérique unique sécurisé. Problème, ce schéma est décrié par plusieurs pays, dont la France. La CNIL avait pointé plusieurs problèmes en juillet. La Commission Supérieure du Numérique et des Postes et le Cigref lui emboitent le pas. 
+
+
+**[Directive NIS2](https://www.cyber-securite.fr/la-directive-nis2-un-pas-vers-une-cybersecurite-renforcee )** 
+> La directive NIS2 représente une évolution majeure dans la régulation de la cybersécurité au sein de l’Union européenne. Adoptée en janvier 2023, elle vise à renforcer la résilience des infrastructures critiques face aux menaces cybernétiques toujours plus sophistiquées.	
+
+
+
+
 
 
 
