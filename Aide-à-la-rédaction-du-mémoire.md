@@ -6,7 +6,7 @@
 
 **[iso-iec-27005-2022](https://github.com/artafak/ESD_Ressources/blob/main/M%C3%A9moire/iso-iec-27005-2022-fr_translated.pdf)** (_2022 - 4ème Edition_)  **EN/FR**   
 > _Sécurité de l'information, cybersécurité et protection de la vie privée — Conseils sur la gestion des risques liés à la sécurité de l'information_  
-> Document de référence de la norme internationale strandard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS (ou autre méthode)  
+> Document de référence de la norme internationale standard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS RM (ou autre méthode similaire)  
 
 
 **[Certification EUCS](https://next.ink/149114/cybersecurite-europeenne-en-france-les-critiques-continuent-de-pleuvoir-sur-eucs)** 
@@ -17,14 +17,39 @@
 > La directive NIS2 représente une évolution majeure dans la régulation de la cybersécurité au sein de l’Union européenne. Adoptée en janvier 2023, elle vise à renforcer la résilience des infrastructures critiques face aux menaces cybernétiques toujours plus sophistiquées.	
 
 
+*** 
+
+
+## Présentation de votre projet
+
+
+Avant toute chose, vous devez présenter votre projet. Il sera nécessaire de l'aborder dans un **contexte** (_pourquoi ce projet ?_), **une temporalité** (_Combien de temps à pris le projet dans la globalité ? Combien de temps à duré chaque étape ?_), et en faire **l'expression de besoin** (_A quoi il sert et quelle est sa plus-value ?_) sans oublier de citer les **rôles de chaque acteur** du projet (_responsable du projet, responsable hiérarchique, responsable technique ..._)
+
+Pour le contexte, expliquez en détail l'intérêt du projet 
+_Quelle est la situation actuelle ? (ses problématiques, ses forces, ses faiblesses ...). Pourquoi ce projet ? Quels ont été les enjeux pour l'entreprise ? Pourquoi ce projet a été choisi plutôt qu'un autre ? Le besoin était t-il crucial ou d'intérêt pour l'entreprise ? Est-il rattaché à un autre projet de plus grande (ou moindre) envergure ?_
+Il est essentiel que dans cette étape, le lecteur de votre dossier puisse comprendre facilement l'intérêt du projet dans l'écosystème de votre entreprise, et les enjeux qu'il suscite.
+
+Pour la temporalité, il est préférable d'utiliser un schéma clair, avec des étapes bien définies dans une durée fixe. Un diagramme de Gantt fera l'affaire, et est assez simple à réaliser. Un outil gratuit et opensource comme [GanttProject](https://www.ganttproject.biz/download/gp30) vous facilitera la tâche, sinon vous pouvez opter pour des sites en ligne qui vous donneront le même résultat. 
+
+Pour déterminer les actions du projet et en déduire des étapes claires, [un PDCA (Plan-Do-Check-Act)](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/) sera essentiel et surtout enrichissant pour bien comprendre le raisonnement autour de votre projet. 
+
+Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utilisez une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'oeil qui est responsable de quoi dans votre projet.
+
+
+## Réaliser l'analyse de risques
+
+Utilisez la méthode EBIOS Risk Manager vue en cours. Vous pouvez retrouver les documents de référence ici : 
+- [La méthode EBIOS RM](https://cyber.gouv.fr/la-methode-ebios-risk-manager) (sur cyber.gouv.fr) avec l'explication de la méthodologie, et les objectifs détaillés des 5 ateliers. 
+- Le [guide de référence de la méthode EBIOS RM 2024](https://cyber.gouv.fr/sites/default/files/document/20240901_Guide-EBIOS-RM-V1.5.pdf) indispensable pour comprendre les objectifs et les éléments à considérer à chaque étape. 
+- Les [fiches méthodes](https://cyber.gouv.fr/sites/default/files/2018/10/fiches-methodes-ebios_projet.pdf) à suivre pas à pas pour chacun des 5 ateliers. 
+
+En complément, vous pouvez suivre [les cours en ligne EBIOS RM - la méthode dans la pratique](https://amnbrains.com/series/ebios-rm-dans-la-pratique) qui offrent un complément détaillé sur chaque élément à travers les ateliers à réaliser.
 
 
 
 
 
-## liens utiles 
-[- rappel rapide du PDCA (Plan-Do-Check-Act) et schema propre](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/)  
-[- EBIOS RM - La méthode dans la pratique](https://amnbrains.com/series/ebios-rm-dans-la-pratique) _vue détaillée des ateliers et des méthodologies par étape_
+
 
 
 
