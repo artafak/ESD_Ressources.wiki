@@ -24,7 +24,7 @@
 
 ## liens utiles 
 [- rappel rapide du PDCA (Plan-Do-Check-Act) et schema propre](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/)  
-
+[- EBIOS RM - La méthode dans la pratique](https://amnbrains.com/series/ebios-rm-dans-la-pratique) _vue détaillée des ateliers et des méthodologies par étape_
 
 
 
