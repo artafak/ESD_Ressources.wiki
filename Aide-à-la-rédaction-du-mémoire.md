@@ -59,9 +59,13 @@ _Sécurité de l'information, cybersécurité et protection de la vie privée �
 Document de référence de la norme internationale standard, qui sert de base à l'analyse de risque, pour ensuite l'exploiter avec EBIOS RM (ou autre méthode similaire)  
 - la [Certification **EUCS**](https://next.ink/149114/cybersecurite-europeenne-en-france-les-critiques-continuent-de-pleuvoir-sur-eucs) qui a pour mission de planter un cadre commun et les bases pour un marché numérique unique sécurisé au niveau européen. 
 
+Vous pouvez rechercher sur le site de l'ANSSI [un guide sur l'**etat de l'art** de nombreuses technologies](https://cyber.gouv.fr/publications?field_type_de_publication_target_id%5B934%5D=934) que vous présentez dans votre projet _(Infrastructures virtuelles de type VMWare, cloud, Intelligence artificielle, architecture en tiers ...)_
+
 Dans le cas où votre entreprise est un OIV (_Opérateur d'Importance Vitale_) ou relié à un organisme publique traitant des données sensibles, vous pourriez avoir besoin de [la **liste des 70 recommandations** pour les architectures des SI sensibles ou DR](https://cyber.gouv.fr/publications/recommandations-pour-les-architectures-des-si-sensibles-ou-dr) 
 
-
+- L'[**Instruction Interministérielle n° 901**/SGDSN/ANSSI](https://cyber.gouv.fr/instruction-interministerielle-n901) (II 901) du 28 janvier 2015 définit les objectifs et les mesures de sécurité minimales relatifs à la protection des informations sensibles, notamment celles relevant du niveau Diffusion Restreinte (DR). 
+Elle s'applique aux administrations de l'État qui mettent en œuvre des systèmes d'information sensibles ; aux entités publiques ou privées soumises à la réglementation relative à la protection du potentiel scientifique et technique de la nation (PPST) qui mettent en œuvre des systèmes d'information sensibles ; à toute autre entité publique ou privée qui met en œuvre des systèmes d'information Diffusion Restreinte.
+- La [série de recommandations de l’ANSSI pour l’**hébergement des systèmes d’information sensibles dans le cloud** (SecNumCloud)](https://cyber.gouv.fr/recourir-des-solutions-cloud) qui est un outil d’aide à la décision pour les entités, qui envisagent un hébergement cloud pour leurs systèmes d’information (SI) de niveau diffusion restreinte, les SI sensibles des opérateurs d’importance vitale et des opérateurs de services essentiels, ainsi que des SI d’importance vitale (SIIV). 
 
 
 ***
