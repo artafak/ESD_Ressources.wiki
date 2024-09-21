@@ -11,3 +11,7 @@ Ces QCM ont été réalisés en se basant sur les supports de cours (_version 20
 [Module 6 : **Investigation numérique**](https://docs.google.com/forms/d/1foAX5pTkV-q0QC-yqPB1-xBZnDsd7QibUCq5syfXkb0/prefill)  
 [Module 7 : **Analyse de malwares**](https://docs.google.com/forms/d/123vSiXW2CS8g2kzKH5AGxBUeVjJA0DeR1qf1oyDS_uk/prefill)  
 [Module 8 : **Juridique et RGPD**](https://docs.google.com/forms/d/1IjC-fWDXb3TyUa_WpCIbffaOYNW_BpQ93QMHK_gA4KQ/prefill)  
+
+***
+
+Pour vous aider, n'hésitez pas à utiliser les [cheatsheet de l'ESD Cybersecurity Academy](https://github.com/ESD-academy/cheatsheet) 
