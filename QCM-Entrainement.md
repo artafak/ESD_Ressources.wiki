@@ -1,6 +1,12 @@
-## Liens vers les entrainements aux QCM
+## QCM d'entrainements
 
-Ces QCM ont été réalisés en se basant sur les supports de cours (_version 2024_) de l'ESD.
+Ces QCM réalisés sur _Google Forms_ permettent de s'entraîner sur les différents modules avant les examens. 
+
+**La plupart d'entre eux intègrent les questions des examens blancs fournis par l'ESD**. Les questions sont basées sur les supports de cours de la promotion **2023-2024** et ne devraient pas fondamentalement changer dans les années suivantes.
+
+Les questionnaires ont été réalisés par les apprenants de la session de Rennes. Une fois le formulaire complété, vous recevrez les résultats directement sur le compte _Google Forms_ associé à votre compte Google utilisé (@esdacademy), et aussi sur votre boite mail. Les réponses sont aussi disponibles.
+
+Si vous souhaitez contribuer et adapter les formulaires, n'hésitez pas à faire une demande pour obtenir les droits d'édition.
 
 
 
