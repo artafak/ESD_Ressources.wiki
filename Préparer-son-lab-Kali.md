@@ -1,0 +1,166 @@
+# Commandes et configurations pour Debian/Kali
+
+## Commandes de base
+
+Afficher les interfaces réseau  : `ip a`
+
+Eteindre et allumer une interface
+```
+ifdown enp0s3
+ifup enp0s3
+```
+évidemment, si **enp0s3** est l'interface que vous souhaitez redémarrer. Faîtes un `ip a` pour afficher vos interfaces réseau
+
+
+Redémarrer : `reboot` ou `shutdown -r now`
+
+
+***
+
+## Octroyer les droits root à un utilisateur via sudoers
+_Vous permet de donner les droits root à _username_ une bonne fois pour toute, en s'affranchissant de la commande sudo._
+```
+echo "username ALL=(ALL:ALL) ALL" >> /etc/sudoers
+```
+
+
+## Redémarrer les services réseau
+
+```
+(sudo) service networking restart
+(sudo) service NetworkManager restart
+```
+
+***
+
+
+## Configurer un Proxy
+
+On considère ici que vous êtes connecté en root (super utilisateur). Adaptez les commandes si nécessaire
+X.X.X.X = IP de votre proxy
+
+**Configuration du proxy dans _bashrc_:**
+```
+echo "export http_proxy=http://X.X.X.X:8080" >> /root/.bashrc
+echo "export https_proxy=http://X.X.X.X:8080" >> /root/.bashrc
+```
+
+**configuration dans _/etc/environment_**
+```
+echo 'export http_proxy=http://X.X.X.X:8080' >> /etc/environment
+echo 'export https_proxy=http://X.X.X.X:8080' >> /etc/environment
+```
+
+**Créer _.wgetrc_**
+```
+echo 'http_proxy=http://X.X.X.X:8080' >> /root/.wgerc
+echo 'https_proxy=http://X.X.X.X:8080' >> /root/.wgerc
+```
+
+AVANT DE FAIRE UN APT UPDATE, REDEMARREZ VOTRE KALI pour que les variables d'environnement soient chargées dans l'environnement de l'utilisateur
+
+***
+
+## Gestionnaire de paquets (APT)
+
+**Mettre à jour la clé PGP du dépot Kali Linux**
+```
+wget -q -O - https://archive.kali.org/archive-key.asc | apt-key add
+wget https://archive.kali.org/archive-key.asc -O /etc/apt/trusted.gpg.d/kali-archive-keyring.asc
+apt-get update
+```
+
+**Configurer le proxy dans le Gestionnaire de paquets**
+```
+echo 'Acquire::http::Proxy "http://X.X.X.X:8080";' >> /etc/apt/apt.conf
+```
+
+**bypasser la sécurité lors des connexions aux dépots de mise à jour**
+```
+apt update --allow-insecure-repositories --allow-unauthenticated
+```
+_/!\ A ne pas faire dans un environnement en production !_
+
+**résoudre les problèmes de dépendances manquantes ou incomplètes**
+```
+apt update --fix-missing`
+```
+
+
+***
+
+## Désactiver l'IPv6
+
+**De manière immédiate**
+```
+sysctl -w net.ipv6.conf.all.disable_ipv6=1
+sysctl -w net.ipv6.conf.default.disable_ipv6=1
+```
+
+**de manière définitive** (nécessite un redémarrage)
+```
+echo 'net.ipv6.conf.all.disable_ipv6=1' >> /etc/sysctl.conf
+echo 'net.ipv6.conf.default.disable_ipv6=1' >> /etc/sysctl.conf
+
+```
+
+***
+
+## VirtualBox : Installation des Addons Invités
+
+```
+sudo apt update
+sudo apt install build-essential dkms linux-headers-$(uname -r)
+```
+Ensuite faîtes **Périphériques** > **Insérer l'image CD des additions invité**
+
+Exécutez ensuite le script d'installation des Additions invité
+```
+sudo mkdir -p /mnt/cdrom
+sudo mount /dev/cdrom /mnt/cdrom
+cd /mnt/cdrom
+sudo sh ./VBoxLinuxAdditions.run --nox11
+```
+Il sera nécessaire de redémarrer une fois l'installation terminée
+`sudo shutdown -r now` 
+
+
+
+**Ajouter votre _username_ actuel au groupe _vboxsf_**
+_pour permettre les fonctions de glisser-déposer ou encore d'accéder aux dossiers partagés entre votre VM et l'hôte_
+`sudo usermod -aG vboxsf -a <username>`
+
+
+
+
+
+## Installer Docker
+Sources : 
+* https://docs.docker.com/engine/install/debian/ 
+
+Configurer la clé GPG pour accéder au dépot Docker de manière sécurisée et ajout du dépot officiel Docker
+```
+sudo apt-get update
+sudo apt-get install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian $(. /etc/os-release && echo "$VERSION_CODENAME") stable" > /etc/apt/sources.list.d/docker.list
+```
+
+
+***
+
+
+
+Ensuite, pour plus de confort :
+
+
+
+
+
+
+
+
+
+
