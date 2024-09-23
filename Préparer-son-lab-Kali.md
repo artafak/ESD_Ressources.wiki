@@ -132,7 +132,9 @@ Il sera nécessaire de redémarrer une fois l'installation terminée
 
 **Ajouter votre _username_ actuel au groupe _vboxsf_**
 _pour permettre les fonctions de glisser-déposer ou encore d'accéder aux dossiers partagés entre votre VM et l'hôte_
-`sudo usermod -aG vboxsf -a <username>`
+```
+sudo usermod -aG vboxsf -a <username>
+```
 
 
 
