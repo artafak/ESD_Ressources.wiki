@@ -7,7 +7,7 @@ Sorte de caverne d'Ali Baba, qui peut aider pendant les cours, les annexes, ou p
 # Commun
 
 [AcronymFinder](https://www.acronymfinder.com/Information-Technology/RPO.html) pour retrouver la définition des acronymes
-
+[RoadMap des certifications en sécurité informatique](https://pauljerimy.com/security-certification-roadmap/)    
 
 
 
