@@ -18,11 +18,13 @@ Redémarrer : `reboot` ou `shutdown -r now`
 ***
 
 ## Octroyer les droits root à un utilisateur via sudoers
-_Vous permet de donner les droits root à _username_ une bonne fois pour toute, en s'affranchissant de la commande sudo._
+_Vous permet de donner les droits root à **username** une bonne fois pour toute, en s'affranchissant de la commande sudo._
 ```
 echo "username ALL=(ALL:ALL) ALL" >> /etc/sudoers
 ```
+_/!\ remplacez **username** par le nom de votre utilisateur_
 
+***
 
 ## Redémarrer les services réseau
 
@@ -83,7 +85,7 @@ _/!\ A ne pas faire dans un environnement en production !_
 
 **résoudre les problèmes de dépendances manquantes ou incomplètes**
 ```
-apt update --fix-missing`
+apt update --fix-missing
 ```
 
 
