@@ -184,6 +184,20 @@ python3 -m venv venv
 source venv/bin/activate
 ```
 
+***
+
+# Outils
+
+## Emplacement des wordlists
+```
+\usr\share\wordlists
+```
+Exemples :  
+_\usr\share\wordlists\rockyou.txt_   
+_\usr\share\wordlists\dirbuster\directory-list-1.0.txt_    
+
+
+
 
 
 
