@@ -20,4 +20,9 @@ Si vous souhaitez contribuer et adapter les formulaires, n'hésitez pas à faire
 
 ***
 
-Pour vous aider, n'hésitez pas à utiliser les [cheatsheet de l'ESD Cybersecurity Academy](https://github.com/ESD-academy/cheatsheet) 
+Pour vous aider, n'hésitez pas à utiliser les [cheatsheet de l'ESD Cybersecurity Academy](https://github.com/ESD-academy/cheatsheet)    
+
+***
+
+[Quiz exigences ISO 22301 version 2019](https://www.pqb.fr/quiz-quiz-exigences-iso-22301-version-2019.php)   
+
