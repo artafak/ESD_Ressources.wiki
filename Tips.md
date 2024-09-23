@@ -1,5 +1,5 @@
-Des liens vers des sites, des vidéos, des outils, 
-Sorte de caverne d'Ali Baba, qui peuvent aider pendant les cours, les annexes, ou pour votre mémoire...
+Des liens vers des sites, des vidéos, des outils,    
+Sorte de caverne d'Ali Baba, qui peut aider pendant les cours, les annexes, ou pour votre mémoire...
 
 
 ***
@@ -7,18 +7,18 @@ Sorte de caverne d'Ali Baba, qui peuvent aider pendant les cours, les annexes, o
 
 # DevSecOps
 
-https://creativecommons.org/share-your-work/cclicenses/
-https://darknetdiaries.com/episode/148/
-https://linc.cnil.fr/cookieviz-une-dataviz-en-temps-reel-du-tracking-de-votre-navigation
-https://waf.ninja/
-https://github.com/mevimo/youbit
-https://github.com/secfigo/Awesome-Fuzzing
-https://github.com/cpuu/awesome-fuzzing
-https://snyk.io/fr/product/snyk-code/
-https://owasp.org/www-project-dependency-check/
-https://owasp.org/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf
-https://owasp.org/www-project-top-10-ci-cd-security-risks/
-https://owasp.org/www-project-application-security-verification-standard/
-https://www.first.org/cvss/calculator/4.0
-https://stackoverflow.com/questions/16891729/best-practices-salting-peppering-passwords 
-https://media.licdn.com/dms/image/v2/D4E10AQEyLsGeCb262g/image-shrink_800/image-shrink_800/0/1713877368227?e=2147483647&v=beta&t=bWt7esGFF0o5itOzzrVnXhNyzT6UiWJamurJfpLUMho
+https://creativecommons.org/share-your-work/cclicenses/  
+https://darknetdiaries.com/episode/148/  
+https://linc.cnil.fr/cookieviz-une-dataviz-en-temps-reel-du-tracking-de-votre-navigation  
+https://waf.ninja/  
+https://github.com/mevimo/youbit  
+https://github.com/secfigo/Awesome-Fuzzing  
+https://github.com/cpuu/awesome-fuzzing  
+https://snyk.io/fr/product/snyk-code/  
+https://owasp.org/www-project-dependency-check/  
+https://owasp.org/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf  
+https://owasp.org/www-project-top-10-ci-cd-security-risks/  
+https://owasp.org/www-project-application-security-verification-standard/  
+https://www.first.org/cvss/calculator/4.0  
+https://stackoverflow.com/questions/16891729/best-practices-salting-peppering-passwords   
+https://media.licdn.com/dms/image/v2/D4E10AQEyLsGeCb262g/image-shrink_800/image-shrink_800/0/1713877368227?e=2147483647&v=beta&t=bWt7esGFF0o5itOzzrVnXhNyzT6UiWJamurJfpLUMho   
