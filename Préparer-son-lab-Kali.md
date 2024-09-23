@@ -196,8 +196,8 @@ source venv/bin/activate
 ```
 Exemples :  
 _\usr\share\wordlists\rockyou.txt_   
-_\usr\share\wordlists\dirbuster\directory-list-1.0.txt_    
-
+_\usr\share\wordlists\dirbuster\directory-list-1.0.txt_      
+Plus d'infos : https://www.kali.org/tools/wordlists/
 
 
 
