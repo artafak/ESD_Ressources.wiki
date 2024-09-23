@@ -2,3 +2,6 @@
 
 Dans ce wiki ont été condensés tous les liens, ressources et documents utiles pour vous faire gagner du temps dans la réalisation de votre mémoire et de vos annexes. **Profitez-en**, **faites les vivre**, **mettez-les à jour** et **ajoutez des éléments** qui pourraient manquer **pour en faire profiter les autres**.
 
+
+
+Lien vers la [fiche du RNCP du diplôme Expert(e) en Sécurité Digitale](https://www.francecompetences.fr/recherche/rncp/36399/) sur le site francecompétences 
