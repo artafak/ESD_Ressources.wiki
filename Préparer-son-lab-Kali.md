@@ -106,7 +106,9 @@ echo 'net.ipv6.conf.default.disable_ipv6=1' >> /etc/sysctl.conf
 
 ***
 
-## VirtualBox : Installation des Addons Invités
+# VirtualBox 
+##Installation des Addons Invités
+
 
 ```
 sudo apt update
@@ -124,7 +126,7 @@ sudo sh ./VBoxLinuxAdditions.run --nox11
 Il sera nécessaire de redémarrer une fois l'installation terminée
 `sudo shutdown -r now` 
 
-
+## Ajout de votre utilisateur au groupe vboxsf
 
 **Ajouter votre _username_ actuel au groupe _vboxsf_**
 _pour permettre les fonctions de glisser-déposer ou encore d'accéder aux dossiers partagés entre votre VM et l'hôte_
@@ -134,7 +136,7 @@ _pour permettre les fonctions de glisser-déposer ou encore d'accéder aux dossi
 
 
 
-## Installer Docker
+# Installer Docker
 Sources : 
 * https://docs.docker.com/engine/install/debian/ 
 
@@ -151,9 +153,34 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.
 
 ***
 
+# Environnement Python
+
+## Installer Python (complet)
+
+```
+apt install gcc wget libpq-dev python3-full -y
+```
+## Installer et mettre à jour PIP
+
+**installer pip et le mettre à jour**
+```
+python3 -m pip install --upgrade pip
+```
+
+**installer un module avec pip**
+```
+python3 -m pip install XXXXXXX
+```
+Exemple : _python3 -m pip install cmake wheel setuptools pycrypto distorm3 jsonschema --upgrade_
 
 
-Ensuite, pour plus de confort :
+## Créer un environnement virtuel Python
+
+**Création de l'environnement et activation**
+```
+python3 -m venv venv
+source venv/bin/activate
+```
 
 
 
