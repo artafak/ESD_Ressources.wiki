@@ -22,3 +22,4 @@ https://owasp.org/www-project-application-security-verification-standard/
 https://www.first.org/cvss/calculator/4.0  
 https://stackoverflow.com/questions/16891729/best-practices-salting-peppering-passwords   
 https://media.licdn.com/dms/image/v2/D4E10AQEyLsGeCb262g/image-shrink_800/image-shrink_800/0/1713877368227?e=2147483647&v=beta&t=bWt7esGFF0o5itOzzrVnXhNyzT6UiWJamurJfpLUMho   
+https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/Referrer-Policy   
