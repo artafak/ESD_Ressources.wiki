@@ -18,4 +18,4 @@ Dans ce wiki ont été condensés tous les liens, ressources et documents utiles
 
 ### Links
 
-![https://i.ibb.co/GC5GPSV/01-rncp.png](https://i.ibb.co/GC5GPSV/01-rncp.png)
+[https://i.ibb.co/GC5GPSV/01-rncp.png](https://i.ibb.co/GC5GPSV/01-rncp.png)
