@@ -111,6 +111,13 @@ echo 'net.ipv6.conf.default.disable_ipv6=1' >> /etc/sysctl.conf
 # VirtualBox 
 ## Installation des Addons Invités
 
+### Via le gestionnaire de paquets et Internet
+```
+apt-get install -y --reinstall virtualbox-guest-x11
+```
+
+
+### OU En utilisant le cd-rom des addons invités
 
 ```
 sudo apt update
