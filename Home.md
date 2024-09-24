@@ -5,15 +5,6 @@ Dans ce wiki ont été condensés tous les liens, ressources et documents utiles
 
 
 ***
-
-### Liens
-[Fiche du RNCP du diplôme Expert(e) en Sécurité Digitale](https://www.francecompetences.fr/recherche/rncp/36399/) sur le site FranceCompétences   
-[ClassRoom](https://classroom.google.com/u/1/h)   
-[Github ESD-CyberSecurity Academy](https://github.com/ESD-academy)   
-[Site officiel ESD Cybersecurity Academy](https://esdacademy.eu/)   
-[Les CTF de l'ESD Cybersecurity Academy](https://esd.ctfd.io/) sur le site de ctfd.io
-
-
 ***
 
 ### Links
