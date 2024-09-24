@@ -16,7 +16,8 @@ Si vous souhaitez contribuer et adapter les formulaires, n'hésitez pas à faire
 [Module 5 : **SOC Security Manager**](https://docs.google.com/forms/d/1LSHMuh8zPLBdrcTbOgUq1xUyojVs9ADlNboUNg1mf9c/prefill)  
 [Module 6 : **Investigation numérique**](https://docs.google.com/forms/d/1foAX5pTkV-q0QC-yqPB1-xBZnDsd7QibUCq5syfXkb0/prefill)  
 [Module 7 : **Analyse de malwares**](https://docs.google.com/forms/d/123vSiXW2CS8g2kzKH5AGxBUeVjJA0DeR1qf1oyDS_uk/prefill)  
-[Module 8 : **Juridique et RGPD**](https://docs.google.com/forms/d/1IjC-fWDXb3TyUa_WpCIbffaOYNW_BpQ93QMHK_gA4KQ/prefill)  
+[Module 8 : **Juridique et RGPD**](https://docs.google.com/forms/d/1IjC-fWDXb3TyUa_WpCIbffaOYNW_BpQ93QMHK_gA4KQ/prefill)
+[Module 9 : **Gestion des risques SI avec ISO 27005 et EBIOS Risk Manager**](https://docs.google.com/forms/d/e/1FAIpQLSfZud-oUQc_GST92BX_8FWF-XzKhDBVbNsjEByNIHGMebodOQ/viewform)  
 
 ***
 
