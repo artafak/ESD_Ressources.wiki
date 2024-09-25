@@ -11,16 +11,19 @@ Si vous souhaitez contribuer et adapter les formulaires, n'hésitez pas à faire
 
 
 [Modules 1 & 2 : **Lead Pentester + THA**](https://docs.google.com/forms/d/18tYtlZVRFJwPD5w2JC7g3EnrOM9JvJzPlcj5r0xJXq4/viewform)  
-[Module 4 : **Cyberdéfense**](https://docs.google.com/forms/d/1IcKbDws3Bu95bqQWX2mse-hRzftHvHHTu2-l35kPDBE/viewform)  
-[Module 4 : **Cyberdéfense n°2**](https://docs.google.com/forms/d/1qYNV93TlbfCyRPzJ1Jfg_l4nyDabkPomjbjiCDtECNc/viewform)  
-[Module 5 : **SOC Security Manager**](https://docs.google.com/forms/d/1LSHMuh8zPLBdrcTbOgUq1xUyojVs9ADlNboUNg1mf9c/viewform)  
-[Module 6 : **Investigation numérique**](https://docs.google.com/forms/d/1foAX5pTkV-q0QC-yqPB1-xBZnDsd7QibUCq5syfXkb0/viewform)  
-[Module 7 : **Analyse de malwares**](https://docs.google.com/forms/d/123vSiXW2CS8g2kzKH5AGxBUeVjJA0DeR1qf1oyDS_uk/viewform)  
-[Module 8 : **Juridique et RGPD**](https://docs.google.com/forms/d/e/1FAIpQLSeDsBn2J1CoPzfRVRv-vCVcpp_rYncZrbM_3Sowy5IJ7-dRQQ/viewform)  
+[Module 4 : **Cyberdéfense**](https://docs.google.com/forms/d/15tyxd6IPS3voBKl5NFdqsTTAm04_3c9xtXTh4c66xvE/viewform)  
+[Module 4 : **Cyberdéfense n°2**](https://docs.google.com/forms/d/1UB9BK7FX6GvKOoLnfr91_qfpnSy4pIv5kA1smb3chuE/viewform)  
+[Module 5 : **SOC Security Manager**](https://docs.google.com/forms/d/190Hs7TEZeRVoc2pRV2bfO8ubGMwKkSb2DQHrvfEXcCQ/viewform)  
+[Module 6 : **Investigation numérique**](https://docs.google.com/forms/d/1AO913lBJKzWggb60r-OB1aZEaJJ-RBM2nR6flrCB_3A/viewform)  
+[Module 7 : **Analyse de malwares**](https://docs.google.com/forms/d/1jKIT3irO9ks8DMsOwFxlEiErz-Gy4oOjsRIblNo9AJw/viewform)  
+[Module 8 : **Juridique et RGPD**](https://docs.google.com/forms/d/e/1FAIpQLSeDsBn2J1CoPzfRVRv-vCVcpp_rYncZrbM_3Sowy5IJ7-dRQQ/viewform)   
 [Module 9 : **Gestion des risques SI avec ISO 27005 et EBIOS Risk Manager**](https://docs.google.com/forms/d/1jYHg3990-0LU9s3E4oj0lMHFzylNYrATc9spQFDIQXM/viewform)   
 [Module 10 : **Intégration SMSI avec ISO 27001**](https://docs.google.com/forms/d/15b6CoxjGUIDXDMqNFg2njbd00dKNqShWLpbfr2Z4ADU/viewform)    
 [Module 11 : **Plan de continuité (PCA) avec ISO 22301**](https://docs.google.com/forms/d/e/1FAIpQLScCTSXmOc2WtSJdK-TODL27qzPzk8JiDkCJjzKAk7bW5grt_w/viewform)   
 [Module 12 : **DevSecOps**](https://docs.google.com/forms/d/191df9GCoCW2wleueTIJjC-cuo0V3-rEH449G12ucqtc/viewform)      
+
+
+Les versions en PDF (de sauvegarde) de tous les QCM d'entrainement sont disponibles [ici](https://github.com/artafak/ESD_Ressources/blob/main/Divers/Sauvegarde%20QCM%20en%20PDF.zip)   
 
 ***
 
