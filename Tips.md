@@ -36,5 +36,12 @@ https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/Referrer-Policy
 https://www.netnea.com/cms/apache-tutorials/  
 https://hackropole.fr/fr/challenges/  
 https://www.sstic.org/2024/presentation/ctf_fcsc/  
+https://www.browserstack.com/guide/devops-lifecycle  
+https://github.com/ESD-academy/Outils/blob/master/DevOps%20security/Tableau%20de%20bord-DevSecOps-ESDacademy-v2.xlsx  
+Questionaire basé sur Mehari Expert => https://sharing.oodrive.com/share-access/sharings/NkI7_i_d.bk3AkN6w  
+Vidéo sur la situation des services/apps en général, et une fin sur la régulation (USA/EU) : https://www.youtube.com/watch?v=4EmstuO0Em8&t=2561s   
+
+
+
  
 
