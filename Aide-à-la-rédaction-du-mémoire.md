@@ -74,7 +74,7 @@ Dans le cas où votre entreprise est un OIV (_Opérateur d'Importance Vitale_) o
 Elle s'applique aux administrations de l'État qui mettent en œuvre des systèmes d'information sensibles ; aux entités publiques ou privées soumises à la réglementation relative à la protection du potentiel scientifique et technique de la nation (PPST) qui mettent en œuvre des systèmes d'information sensibles ; à toute autre entité publique ou privée qui met en œuvre des systèmes d'information Diffusion Restreinte.
 - La [série de recommandations de l’ANSSI pour l’**hébergement des systèmes d’information sensibles dans le cloud** (SecNumCloud)](https://cyber.gouv.fr/recourir-des-solutions-cloud) qui est un outil d’aide à la décision pour les entités, qui envisagent un hébergement cloud pour leurs systèmes d’information (SI) de niveau diffusion restreinte, les SI sensibles des opérateurs d’importance vitale et des opérateurs de services essentiels, ainsi que des SI d’importance vitale (SIIV). 
 
-N'hésitez pas à **demander une version étudiante à durée limitée du logiciel Agile Risk Manager** de all4tec, qui vous aidera grandement à faire votre analyse de risques. Toutes les infos sur l'[ENT de l'ESD](https://ent.esdacademy.eu).       
+N'hésitez pas à **demander une version étudiante à durée limitée du logiciel Agile Risk Manager** de all4tec, qui vous aidera grandement à faire votre analyse de risques. Toutes les infos sur l'[ENT de l'ESD](https://sites.google.com/esdacademy.eu/dashboard-stagiaire-esdb5/accueil?pli=1&authuser=3#h.274r77wa4rc5).       
 
 
 ***
