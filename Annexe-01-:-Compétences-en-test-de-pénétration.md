@@ -14,5 +14,5 @@
 `nmap -sV -sT X.X.X.X`  scan rapide avec Nmap   
 `dirb http://monsite.fr /usr/share/dirb/wordlists/common.txt`   exemple de commande pour Dirb   
 `python3 -m http.server 80` démarrer un serveur http python en local    
-`crackmapexec smb -u UTILISATEUR -p MOTDEPASSE -d DOMAINE X.X.X.0/24`  Utilisation de crackmapexec _(rajouter `-x`pour exécuter une commande particulière)_   
+`crackmapexec smb -u UTILISATEUR -p MOTDEPASSE -d DOMAINE X.X.X.0/24`  Utilisation de crackmapexec _(rajouter `-x` pour exécuter une commande particulière)_   
 `smbclient -U DOMAINE/UTILISATEUR -L IPCIBLE`   smbclient   
