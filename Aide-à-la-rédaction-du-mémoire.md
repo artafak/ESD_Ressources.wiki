@@ -43,7 +43,7 @@ Pour déterminer les actions du projet et en déduire des étapes claires, [un P
 
 Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utiliser une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.    
 Plus de détails sur [ce site](https://gayaconseil.com/project/guide-matrice-raci/)    
-Des modèles déjà prêts de matrice RACI sont disponibles sur le dépot Github, ou sur [ce site](https://www.smartsheet.com/content/raci-templates).     
+Des modèles déjà prêts de matrice RACI sont disponibles sur le [dépot Github](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20du%20m%C3%A9moire), ou sur [ce site](https://www.smartsheet.com/content/raci-templates).     
 
 ## Réaliser l'analyse de risques
 
