@@ -1,7 +1,7 @@
 
 
 # Documents de référence 
-**=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/tree/main/M%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
+**=> Accès aux ressources** dans le [repo Github](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20du%20m%C3%A9moire) ou [sur Google Drive](https://drive.google.com/drive/folders/1uRrSDIXJ9Qi91LRDlxym553bzyB6UbxR?usp=sharing)  
 
 
 *** 
