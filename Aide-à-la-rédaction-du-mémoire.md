@@ -31,12 +31,18 @@ Pour le contexte, expliquez en détail l'intérêt du projet (_Quelle est la sit
 Il est essentiel que dans cette étape, le lecteur de votre dossier puisse comprendre facilement l'intérêt du projet dans l'écosystème de votre entreprise, et les enjeux qu'il suscite.
 Les objectifs du projet doivent être clairs et détaillés. Ces objectifs doivent être [SMART : Spécifiques, Mesurables, Atteignables, Pertinents et Temporellement définis](https://www.e-strategic.fr/blog/objectifs-smart-strategie-marketing-digital/), pour donner un schéma directeur au projet. 
 
+### Diagramme de Gantt
+
 Pour la temporalité, il est préférable d'utiliser un schéma clair, avec des étapes bien définies dans une durée fixe. Un diagramme de Gantt fera l'affaire, et est assez simple à réaliser. Un outil gratuit et opensource comme [GanttProject](https://www.ganttproject.biz/download/gp30) vous facilitera la tâche, sinon vous pouvez opter pour des sites en ligne qui vous donneront le même résultat. N'hésitez pas à faire apparaître les étapes clés du projet, elles vous seront utiles au moment de votre soutenance devant le jury. 
+
+### PDCA
 
 Pour déterminer les actions du projet et en déduire des étapes claires, [un PDCA (Plan-Do-Check-Act)](https://arcancial.fr/le-pdca-plan-do-check-act-ou-appele-aussi-roue-de-deming/) sera essentiel et surtout enrichissant pour bien comprendre le raisonnement autour de votre projet. 
 
-Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utiliser une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.
+### Matrice RACI
 
+Pour déterminer les rôles et les actions de chacun des acteurs du projet, [utiliser une matrice RACI](https://www.manager-go.com/gestion-de-projet/dossiers-methodes/matrice-raci) vous fera gagner du temps. C'est lisible est suffisamment bien fait pour que votre interlocuteur puisse voir en un coup d'œil qui est responsable de quoi dans votre projet.    
+Plus de détails sur [ce site](https://gayaconseil.com/project/guide-matrice-raci/)     
 
 ## Réaliser l'analyse de risques
 
@@ -66,6 +72,8 @@ Dans le cas où votre entreprise est un OIV (_Opérateur d'Importance Vitale_) o
 - L'[**Instruction Interministérielle n° 901**/SGDSN/ANSSI](https://cyber.gouv.fr/instruction-interministerielle-n901) (II 901) du 28 janvier 2015 définit les objectifs et les mesures de sécurité minimales relatifs à la protection des informations sensibles, notamment celles relevant du niveau Diffusion Restreinte (DR). 
 Elle s'applique aux administrations de l'État qui mettent en œuvre des systèmes d'information sensibles ; aux entités publiques ou privées soumises à la réglementation relative à la protection du potentiel scientifique et technique de la nation (PPST) qui mettent en œuvre des systèmes d'information sensibles ; à toute autre entité publique ou privée qui met en œuvre des systèmes d'information Diffusion Restreinte.
 - La [série de recommandations de l’ANSSI pour l’**hébergement des systèmes d’information sensibles dans le cloud** (SecNumCloud)](https://cyber.gouv.fr/recourir-des-solutions-cloud) qui est un outil d’aide à la décision pour les entités, qui envisagent un hébergement cloud pour leurs systèmes d’information (SI) de niveau diffusion restreinte, les SI sensibles des opérateurs d’importance vitale et des opérateurs de services essentiels, ainsi que des SI d’importance vitale (SIIV). 
+
+N'hésitez pas à **demander une version étudiante à durée limitée du logiciel Agile Risk Manager** de all4tec, qui vous aidera grandement à faire votre analyse de risques. Toutes les infos sur l'[ENT de l'ESD](https://ent.esdacademy.eu).       
 
 
 ***
