@@ -65,7 +65,7 @@ AVANT DE FAIRE UN APT UPDATE, REDEMARREZ VOTRE KALI pour que les variables d'env
 
 ## Gestionnaire de paquets (APT)
 
-**Mettre à jour la clé PGP du dépot Kali Linux**
+**Mettre à jour la clé GPG du dépot Kali Linux**
 ```
 wget -q -O - https://archive.kali.org/archive-key.asc | apt-key add
 wget https://archive.kali.org/archive-key.asc -O /etc/apt/trusted.gpg.d/kali-archive-keyring.asc
@@ -83,10 +83,11 @@ apt update --allow-insecure-repositories --allow-unauthenticated
 ```
 _/!\ A ne pas faire dans un environnement en production !_
 
-**résoudre les problèmes de dépendances manquantes ou incomplètes**
-```
-apt update --fix-missing
-```
+**résoudre les problèmes de dépendances manquantes ou incomplètes**   
+`apt update --fix-missing` pour retélécharger les dépendances manquantes   
+`apt update --fix-broken install` pour réparer les dépendances endommagées ou manquantes   
+`apt install -y --reinstall libc6-dev` pour réinstaller une librairie spécifique _(ici libc6-dev)_   
+`dpkg -i --force-overwrite /var/cache/apt/archives/python3-numpy_1%3a1.26.4+ds-11_amd64.deb` pour forcer (écraser) une dépendance refusant de se réinstaller _(ici python3-numpy_1%3a1.26.4+ds-11_amd64.deb)_   
 
 
 ***
@@ -147,7 +148,7 @@ sudo usermod -aG vboxsf -a <username>
 
 
 
-# Installer Docker
+# Installer Docker   
 Sources : 
 * https://docs.docker.com/engine/install/debian/ 
 
