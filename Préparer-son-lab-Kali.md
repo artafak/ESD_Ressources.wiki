@@ -38,8 +38,8 @@ _/!\ remplacez **username** par le nom de votre utilisateur_
 
 ## Configurer un Proxy
 
-On considère ici que vous êtes connecté en root (super utilisateur). Adaptez les commandes si nécessaire
-X.X.X.X = IP de votre proxy
+On considère ici que vous êtes connecté en root (super utilisateur).    
+Adaptez les commandes si nécessaire     X.X.X.X = IP de votre proxy    
 
 **Configuration du proxy dans _bashrc_:**
 ```
