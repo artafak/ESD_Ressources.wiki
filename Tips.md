@@ -15,7 +15,14 @@ Sorte de caverne d'Ali Baba, qui peut aider pendant les cours, les annexes, ou p
 [RoadMap des certifications en sécurité informatique](https://pauljerimy.com/security-certification-roadmap/)    
 
 
+*** 
 
+# Forensic et analyse de malware   
+[Itinéraire des malwares](https://www.stormshield.com/fr/actus/itineraire-des-malwares/)  
+[Forensics Windows : preuves d'exécution](https://frsecure.com/blog/windows-forensics-execution/)    
+[Identifiez les artefacts Windows d'intérêt pour l'investigation](https://openclassrooms.com/fr/courses/1750151-menez-une-investigation-d-incident-numerique-forensic/6474302-identifiez-les-artefacts-windows-dinteret-pour-linvestigation)     
+[Windows Event Forensic Process](https://inria.hal.science/hal-01393763/document)  
+[forensic en environnement Windows](https://k-lfa.info/forensic-windows/)
 
 
 ***
