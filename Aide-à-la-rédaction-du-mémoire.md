@@ -148,8 +148,9 @@ Parmi les personnes que vous pouvez indiquer comme faisant partie de votre organ
 
 ## Mise en page et embellissement  
 Sites (gratuits et sans inscription) pour récupérer des png afin de rendre le mémoire plus agréable    
-* https://www.pngegg.com/
-* https://www.pngwing.com/
+* https://www.pngegg.com/  
+* https://www.pngwing.com/  
+* https://similarpng.com/   
 
 Pour effacer l'arrière plan d'une image et la rendre superposable en format PNG --> [Remove.bg](https://www.remove.bg/upload)    
 
