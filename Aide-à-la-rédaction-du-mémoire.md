@@ -101,7 +101,7 @@ Mettez en lumière les étapes clés de votre projet. Ce sont ces points précis
 - [Lutte contre le financement du terrorisme (Dossier de presse 2015)](https://www.economie.gouv.fr/files/dpfinalluttecontrefinancementterrorisme_18mars2015.pdf)
 - [Analyse médico-légale des artefacts Sandboxie](https://www.researchgate.net/publication/278657655_Forensics_Analysis_of_Sandboxie_Artifacts)    
 - [Types d'environnements Sandbox : techniques et outils](https://www.researchgate.net/publication/366604778_Types_of_Sandbox_Environments_Techniques_and_Tools)   
-
+- [Le rôle de la criminalistique mobile dans les enquêtes sur le terrorisme impliquant l'utilisation de services de stockage en nuage et d'applications de communication](https://www.researchgate.net/publication/312287544_The_Role_of_Mobile_Forensics_in_Terrorism_Investigations_Involving_the_Use_of_Cloud_Storage_Service_and_Communication_Apps)   
 
 
 - Concept SASE
