@@ -144,11 +144,19 @@ _pour permettre les fonctions de glisser-déposer ou encore d'accéder aux dossi
 sudo usermod -aG vboxsf -a <username>
 ```
 
+## Accélération matérielle et Docker   
+Docker utilise une couche de virtualisation imbriquée dans de la virtualisation.  
+La fonction avancée "Activer VT-x/AMD-v imbriqué" n'est pas toujours utilisable.  
+
+Pour déverrouiller cette fonctionnalité, utiliser cette commande directement depuis le dossier de VirtualBox _(C:\Program Files\Oracle\VirtualBox\)_  
+`vboxmanage modifyvm "NOMDELAVM" --nested-hw-virt on`
 
 
 
 
-# Installer Docker   
+
+# Docker   
+## Installer Docker 
 Sources : 
 * https://docs.docker.com/engine/install/debian/ 
 
@@ -160,7 +168,16 @@ sudo install -m 0755 -d /etc/apt/keyrings
 sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
 sudo chmod a+r /etc/apt/keyrings/docker.asc
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian $(. /etc/os-release && echo "$VERSION_CODENAME") stable" > /etc/apt/sources.list.d/docker.list
+apt-get update
 ```
+
+`docker container ls` lister les containers  
+`docker run -it -d --restart=always -p 5000:5000 <NOMDUCONTAINER>:latest` démarre le container avec un redémarrage automatique, avec une interaction (`-it`) et ouvre le port 5000 sur le container et l'hôte.  
+`docker exec -it <container name> /bin/bash` exécute une interaction pour ouvrir un bash sur un container Linux    
+
+
+
+
 
 
 ***
