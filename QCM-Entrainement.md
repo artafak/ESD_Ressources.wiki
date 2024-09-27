@@ -24,7 +24,9 @@ Si vous souhaitez contribuer et adapter les formulaires, n'hésitez pas à faire
 [Module 12 : **DevSecOps**](https://docs.google.com/forms/d/191df9GCoCW2wleueTIJjC-cuo0V3-rEH449G12ucqtc/viewform)      
 
 
-Les versions en PDF _(de sauvegarde)_ de tous les QCM d'entrainement sont disponibles [ici](https://github.com/artafak/ESD_Ressources/tree/main/Divers) et [ici](https://drive.google.com/file/d/1kJH0M-Z7e0kMbsesi4Xoirj9bcuVIEth/view?usp=drive_link)     
+Les versions en PDF _(de sauvegarde)_ de tous les QCM d'entrainement sont disponibles [ici](https://github.com/artafak/ESD_Ressources/tree/main/Divers) ou [là](https://drive.google.com/file/d/1kJH0M-Z7e0kMbsesi4Xoirj9bcuVIEth/view?usp=drive_link)     
+
+Les examens blancs sont disponibles [ici](https://github.com/artafak/ESD_Ressources/tree/main/Divers) ou [là](https://drive.google.com/drive/folders/14V7_Biu-TBwYuB33PX0b-gdpDw7g1RDg?usp=drive_link)   
 
 ***
 
