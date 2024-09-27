@@ -99,7 +99,29 @@ Mettez en lumière les étapes clés de votre projet. Ce sont ces points précis
 - [Rapport de WithSecure (Tim West) sur les risques cyber liés aux JO de Paris 2024 (EN)](https://www.withsecure.com/content/dam/with-secure/en/resources-library/202407_WithSecure_Olympics_Threat_Report_ENG.pdf) [FR ici](https://labs-withsecure-com.translate.goog/publications/olympics-cyber-threats-to-paris-2024?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp)  
 - [Eléments publics de doctrine militaire de lutte informatique offensive](https://www.defense.gouv.fr/sites/default/files/ema/El%C3%A9ments%20publics%20de%20doctrine%20militaire%20de%20lutte%20informatique%20OFFENSIVE.pdf)
 - [Lutte contre le financement du terrorisme (Dossier de presse 2015)](https://www.economie.gouv.fr/files/dpfinalluttecontrefinancementterrorisme_18mars2015.pdf)
-- 
+- [Analyse médico-légale des artefacts Sandboxie](https://www.researchgate.net/publication/278657655_Forensics_Analysis_of_Sandboxie_Artifacts)    
+- [Types d'environnements Sandbox : techniques et outils](https://www.researchgate.net/publication/366604778_Types_of_Sandbox_Environments_Techniques_and_Tools)   
+
+
+
+- Concept SASE
+- La sécurité OT
+- Bypass MFA
+- Pentest d'IA
+- NIS2
+- Oauth2.0-2.1
+- Etat des lieux de la cybersécurité en milieu marirtime : enjeux et défis de la zone océan indien
+- PAM
+- Akira
+- Sécurité des voitures autonomes
+- EDR
+- Bastion Guacamole
+- Zero Trust Security
+- Vulnérabilités sur les satellites
+- Evasion de Sandbox
+- ...
+
+
 
 ***
 
