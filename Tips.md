@@ -4,6 +4,11 @@ Sorte de caverne d'Ali Baba, qui peut aider pendant les cours, les annexes, ou p
 
 ***
 
+![](https://gandalf.lakera.ai/new_level_banner_icon.png) Envie de te mesurer à [Gandalf](https://gandalf.lakera.ai/gandalf) ?   
+
+
+*** 
+
 # Commun
 
 [AcronymFinder](https://www.acronymfinder.com/Information-Technology/RPO.html) pour retrouver la définition des acronymes    
