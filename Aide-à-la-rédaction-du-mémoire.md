@@ -151,6 +151,7 @@ Sites (gratuits et sans inscription) pour récupérer des png afin de rendre le 
 * https://www.pngegg.com/  
 * https://www.pngwing.com/  
 * https://similarpng.com/   
+* https://www.flaticon.com/      
 
 Pour effacer l'arrière plan d'une image et la rendre superposable en format PNG --> [Remove.bg](https://www.remove.bg/upload)    
 
