@@ -116,7 +116,7 @@ echo 'net.ipv6.conf.default.disable_ipv6=1' >> /etc/sysctl.conf
 ```
 apt update    
 echo deb https://fasttrack.debian.net/debian-fasttrack/ XXXXXXX-fasttrack main contrib > /etc/apt/sources.list.d/XXXXXXXXX-fasttrack.list
-apt install virtualbox-guest-x11 linux-headers-$(uname -r) -y
+apt install virtualbox-guest-x11 build-essential dkms linux-headers-$(uname -r) -y
 ```
 Remplacez XXXXXXXXX par le nom de code de votre distribution   
 Pour Debian 11 : `bullseye`    
