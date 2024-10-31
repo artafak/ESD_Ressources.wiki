@@ -1,3 +1,8 @@
+## Accès aux ressources --> [Annexe 12](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2012%20-%20ISO%2022301%20(PCA))
+
+
+
+
 en cours d'écriture ...
 Votre contribution est la bienvenue
 
@@ -12,4 +17,3 @@ Votre contribution est la bienvenue
 
 [Différences entre la norme 22302:2012 et 22301:2019](https://docs.google.com/spreadsheets/d/1UXTNnKL0Hc74hZ1AM01jlBnfwVUU03iL-Cq5KF0UQQg/edit?gid=0#gid=0), fichier réalisé par Florent S. (formateur ESD)
 
-## D'autres ressources sont ici --> [Annexe 12](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2012%20-%20ISO%2022301%20(PCA))
