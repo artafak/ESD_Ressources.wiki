@@ -1,4 +1,4 @@
-## [Accès aux ressources --> Annexe 13](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2013%20-%20ISO%2027001%20(Analyse%20de%20risques)) ou sur [Google Drive](https://drive.google.com/drive/folders/1dTdLv7EPdGfhrewqp5TCMr59cIotPyI3?usp=sharing)
+## Accès aux ressources --> [Annexe 13](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2013%20-%20ISO%2027001%20(Analyse%20de%20risques)) ou sur [Google Drive](https://drive.google.com/drive/folders/1dTdLv7EPdGfhrewqp5TCMr59cIotPyI3?usp=sharing)
 
 ## Documents et liens intéressants
  
