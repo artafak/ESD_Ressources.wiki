@@ -1,4 +1,6 @@
-## Ressources
+## [Accès aux ressources --> Annexe 14](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2014%20-%20Juridique%20et%20RGPD)
+
+## documents
 
 
 **[cnil-pia base de connaissance](https://github.com/artafak/ESD_Ressources/tree/main/R%C3%A9alisation%20des%20annexes/Annexe%2014%20-%20Juridique%20et%20RGPD/cnil-pia-3-fr-basesdeconnaissances.pdf) (pdf)**  
