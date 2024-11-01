@@ -52,6 +52,54 @@ Utilisez la méthode EBIOS Risk Manager vue en cours. Vous pouvez retrouver les 
 - Le [guide de référence de la méthode EBIOS RM 2024](https://cyber.gouv.fr/sites/default/files/document/20240901_Guide-EBIOS-RM-V1.5.pdf) indispensable pour comprendre les objectifs et les éléments à considérer à chaque étape. 
 - Les [fiches méthodes](https://cyber.gouv.fr/sites/default/files/2018/10/fiches-methodes-ebios_projet.pdf) à suivre pas à pas pour chacun des 5 ateliers. 
 
+**ATELIER 1 : Contexte**
+>     - Objectif(s)   
+>     - Cadre temporel & cadre organisationnel   
+>     - Périmètre   
+>     - Mission   
+>     - Valeur métier   
+>         - Bien support   
+>     - Echelle de gravité   
+>     - Evènements redoutés   
+>         - Impact   
+>         - Gravité   
+>     - Socle de sécurité   
+
+**ATELIER 2 SR / OV**   
+>     - Source(s) de risque(s)   
+>     - Objectif(s) visé(s)   
+>         - Tri de pertinence   
+>     - Association SR/OV - Evènements redoutés   
+
+**ATELIER 3 - Scénarios stratégiques**    
+>     - Parties prenantes (Ecosystème)   
+>     - Niveau de menace   
+>         - Niveaux d'exposition   
+>             - Dépendance   
+>             - Pénétration   
+>         - Niveau de fiabilité   
+>             - Confiance   
+>             - Maturité cyber   
+>     - Scénario stratégique   
+>         - Chemin d'attaque (SR - directe ou PP - OV)   
+
+**ATELIER 4 - Scénarios opérationnels**   
+>     - Scénarios opérationnels (basés sur les chemins d'attaques)   
+>         - Mode(s) opératoire(s)   
+>             - action(s) élémentaire(s)   
+>     - Vraisemblance   
+
+
+**ATELIER 5 - Traitement du risque**   
+>     - assemblage des éléments (nous donne le nom de nos risques)   
+>     - évaluation (score de notre risque)     
+>     - Matrice de risque   
+>     - Plan de traitements de risque    
+>     - Matrice de risque résiduel    
+>     - Clôture & validation    
+
+
+
 En complément, vous pouvez suivre [les cours en ligne EBIOS RM - la méthode dans la pratique](https://amnbrains.com/series/ebios-rm-dans-la-pratique) qui offrent un complément détaillé sur chaque élément à travers les ateliers à réaliser.
 
 Pour la création de votre socle de sécurité, il est nécessaire de vous baser sur des référentiels. En fonction du type d'entreprise où vous êtes, vous avez le choix entre :  
