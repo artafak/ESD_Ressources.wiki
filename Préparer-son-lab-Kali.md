@@ -258,6 +258,9 @@ _\usr\share\wordlists\rockyou.txt_
 _\usr\share\wordlists\dirbuster\directory-list-1.0.txt_      
 Plus d'infos : https://www.kali.org/tools/wordlists/
 
+## Seclists  
+`wget -c https://github.com/danielmiessler/SecLists/archive/master.zip -O SecList.zip && unzip SecList.zip && rm -f SecList.zip`  
+Plus d'infos, sur le [Github officiel](https://github.com/danielmiessler/SecLists)  
 
 
 
