@@ -15,6 +15,32 @@ ifup enp0s3
 Redémarrer : `reboot` ou `shutdown -r now`
 
 
+
+## Effacer l'historique des commandes Terminal (_.zsh_history_) 
+`echo "" > ~/.zsh_history & exec $SHELL -l` 
+
+## Configuration du réseau  
+
+`/etc/network/interfaces`
+
+_Exemple_  
+``` 
+# The loopback network interface
+auto lo
+iface lo inet loopback
+ 
+# The primary network interface
+auto enp0s5
+iface enp0s5  inet static
+ address 192.168.2.236
+ netmask 255.255.255.0
+ gateway 192.168.2.254
+ dns-domain sweet.home
+ dns-nameservers 192.168.2.254 1.1.1.1 8.8.8.8
+```
+## Redémarrer le service réseau  
+`sudo systemctl restart networking.service` 
+
 ***
 
 ## Octroyer les droits root à un utilisateur via sudoers
@@ -88,6 +114,8 @@ _/!\ A ne pas faire dans un environnement en production !_
 `apt update --fix-broken install` pour réparer les dépendances endommagées ou manquantes   
 `apt install -y --reinstall libc6-dev` pour réinstaller une librairie spécifique _(ici libc6-dev)_   
 `dpkg -i --force-overwrite /var/cache/apt/archives/python3-numpy_1%3a1.26.4+ds-11_amd64.deb` pour forcer (écraser) une dépendance refusant de se réinstaller _(ici python3-numpy_1%3a1.26.4+ds-11_amd64.deb)_   
+
+
 
 
 ***
